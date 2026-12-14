@@ -19,16 +19,25 @@ trait HasFooter
     /**
      * Configure the Northwestern footer for this panel.
      *
-     * The footer is on by default. Its content (the unit's details and the
-     * Quick Links) comes from config/northwestern-filament-theme.php; the
-     * required university links always render.
+     * The footer is on by default. Leave it on for any panel end users see:
+     * Northwestern's brand guidelines list the footer, with the unit's contact
+     * information and the university's required links, among the elements
+     * required on every Northwestern website. Turning it off is acceptable
+     * only on an internal panel that end users can't reach, such as an
+     * administration panel used by the application's own team.
+     *
+     * Its content (the unit's details and the Quick Links) comes from
+     * config/northwestern-filament-theme.php; the required university links
+     * always render.
      *
      * The office and links parameters are deprecated since 4.1 and will be
      * removed in a future major. They still take precedence over the config.
      * Set `unit.*` and `footer.links` in config/northwestern-filament-theme.php
      * instead.
      *
-     * @param  bool|Closure(): bool  $enabled  Toggle footer rendering.
+     * @see https://www.northwestern.edu/brand/applying-the-brand/websites/
+     *
+     * @param  bool|Closure(): bool  $enabled  Whether the footer renders. Pass false only for internal panels end users can't reach.
      * @param  non-empty-string|null  $officeName  Deprecated: use the `unit.name` config key.
      * @param  non-empty-string|null  $officeAddr  Deprecated: use the `unit.address` config key.
      * @param  non-empty-string|null  $officeCity  Deprecated: use the `unit.city` config key.
