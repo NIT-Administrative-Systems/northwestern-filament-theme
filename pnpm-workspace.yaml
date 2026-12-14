@@ -2,3 +2,9 @@
 minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
   - "@nu-appdev/*"
+
+# The Blade Prettier plugin reaches glob 13 and minimatch 10 through js-beautify
+# and editorconfig, which have no patched release in those majors.
+overrides:
+  glob@<14.0.6: ^14.0.6
+  minimatch@<11.0.8: ^11.0.8
