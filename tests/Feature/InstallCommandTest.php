@@ -87,11 +87,9 @@ it('shows error when theme file cannot be created', function () {
     Log::shouldReceive('warning')->byDefault();
     Log::shouldReceive('debug')
         ->once()
-        ->withArgs(function (string $message, array $context) {
-            return $message === 'MakeThemeCommand did not succeed'
-                && $context['panel_id'] === 'admin'
-                && isset($context['exception'], $context['exception_class']);
-        });
+        ->withArgs(fn (string $message, array $context) => $message === 'MakeThemeCommand did not succeed'
+            && $context['panel_id'] === 'admin'
+            && isset($context['exception'], $context['exception_class']));
 
     // Replace MakeThemeCommand with a stub that throws
     $this->app->instance(

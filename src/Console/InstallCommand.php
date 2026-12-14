@@ -73,7 +73,7 @@ class InstallCommand extends Command
                     Log::debug('MakeThemeCommand did not succeed', [
                         'panel_id' => $panelId,
                         'exception' => $e->getMessage(),
-                        'exception_class' => get_class($e),
+                        'exception_class' => $e::class,
                     ]);
                 }
 
