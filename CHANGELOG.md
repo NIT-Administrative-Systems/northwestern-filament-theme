@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.4.1] - 2026-12-14
+
+### Changed
+
+- The README documents current installs and leaves migration steps to UPGRADING.md, which now holds the legacy config key map. The README and the `footer()` docblock say to leave the footer on for any panel end users see, as Northwestern's brand guidelines require, and allow turning it off only on internal panels they can't reach
+- Development dependencies updated, clearing all but one of the open Dependabot security alerts: Vite 8.4, Prettier 3.10 and the Blade Prettier plugin 1.16.3, whose glob and minimatch a pnpm override lifts to 14 and 11, and the demo app on Vite 8.4, Tailwind CSS 4.3.5, Playwright 1.66 and Percy CLI 1.33, with basic-ftp lifted to 6. The built theme CSS and runtime requirements are unchanged
+
 ## [4.4.0] - 2026-11-12
 
 ### Added
@@ -296,7 +303,8 @@ This is a breaking release. See the [Upgrading Guide](UPGRADING.md) for migratio
 - Optional footer with configurable office contact information
 - Default favicon and brand logo with automatic fallback
 
-[Unreleased]: https://github.com/NIT-Administrative-Systems/northwestern-filament-theme/compare/v4.4.0...HEAD
+[Unreleased]: https://github.com/NIT-Administrative-Systems/northwestern-filament-theme/compare/v4.4.1...HEAD
+[4.4.1]: https://github.com/NIT-Administrative-Systems/northwestern-filament-theme/compare/v4.4.0...v4.4.1
 [4.4.0]: https://github.com/NIT-Administrative-Systems/northwestern-filament-theme/compare/v4.3.0...v4.4.0
 [4.3.0]: https://github.com/NIT-Administrative-Systems/northwestern-filament-theme/compare/v4.2.1...v4.3.0
 [4.2.1]: https://github.com/NIT-Administrative-Systems/northwestern-filament-theme/compare/v4.2.0...v4.2.1
