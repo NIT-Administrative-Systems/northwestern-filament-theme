@@ -7,15 +7,15 @@
         "test": "playwright test"
     },
     "devDependencies": {
-        "@percy/cli": "^1.32.11",
+        "@percy/cli": "^1.33.2",
         "@percy/playwright": "^1.1.2",
-        "@playwright/test": "^1.63.0",
-        "@tailwindcss/vite": "^4.3.3",
-        "@types/node": "^26.6.3",
-        "laravel-vite-plugin": "^3.2.0",
-        "tailwindcss": "^4.3.3",
+        "@playwright/test": "^1.66.0",
+        "@tailwindcss/vite": "^4.3.5",
+        "@types/node": "^26.6.12",
+        "laravel-vite-plugin": "^3.2.1",
+        "tailwindcss": "^4.3.5",
         "typescript": "^7.0.2",
-        "vite": "^8.3.1"
+        "vite": "^8.4.2"
     },
     "engines": {
         "node": ">= 22.0.0",

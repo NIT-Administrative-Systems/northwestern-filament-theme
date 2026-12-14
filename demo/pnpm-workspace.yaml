@@ -2,4 +2,6 @@
 # pnpm reads its own settings from here; pnpm 11 ignores them in .npmrc and package.json.
 minimumReleaseAge: 4320
 overrides:
+  # get-uri 6, under @percy/cli, holds basic-ftp at 5.x.
+  basic-ftp@<6.2.4: ^6.2.4
   fast-xml-parser@<5.7.0: ^5.7.0
