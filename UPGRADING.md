@@ -14,7 +14,23 @@ Moving to the new config is optional in 4.x:
     php artisan vendor:publish --tag=northwestern-filament-theme-config
     ```
 
-2. Copy your values across. `office.addr` becomes `unit.address`, and the `NU_THEME_OFFICE_*` env vars become `NU_UNIT_*`. The README has the [full key map](README.md#moving-from-northwestern-themephp). Values in the new file win over the legacy file, so you can move one field at a time.
+2. Copy your values across. Values in the new file win over the legacy file, so you can move one field at a time.
+
+    | Legacy key (`northwestern-theme.`) | Legacy env var          | New key (`northwestern-filament-theme.`) | New env var       |
+    | ---------------------------------- | ----------------------- | ---------------------------------------- | ----------------- |
+    | `lockup`                           | `NU_THEME_LOCKUP`       | `lockup`                                 | `NU_LOCKUP`       |
+    | `office.name`                      | `NU_THEME_OFFICE_NAME`  | `unit.name`                              | `NU_UNIT_NAME`    |
+    | `office.addr`                      | `NU_THEME_OFFICE_ADDR`  | `unit.address`                           | `NU_UNIT_ADDRESS` |
+    | `office.city`                      | `NU_THEME_OFFICE_CITY`  | `unit.city`                              | `NU_UNIT_CITY`    |
+    | `office.phone`                     | `NU_THEME_OFFICE_PHONE` | `unit.phone`                             | `NU_UNIT_PHONE`   |
+    | `office.fax`                       | `NU_THEME_OFFICE_FAX`   | `unit.fax`                               | `NU_UNIT_FAX`     |
+    | `office.email`                     | `NU_THEME_OFFICE_EMAIL` | `unit.email`                             | `NU_UNIT_EMAIL`   |
+    | none (`->footer(links:)`)          | none                    | `footer.links`                           | none              |
+    | none (hardcoded)                   | none                    | `footer.social`                          | none              |
+
+    The legacy file's `sentry-dsn`, `sentry-enable-apm-js`, `sentry-traces-sample-rate` and `globalAlerts` keys belong to `northwestern-laravel-ui`, not to this theme, and have no equivalent here.
+
+    The legacy `lockup` default in `northwestern-laravel-ui` is the `v8` wordmark URL. Once the legacy file is gone, an unset `lockup` gives the dept 4.0 wordmark instead.
 
 3. Move `->footer()` office and links arguments, and footer component props, into the config. These are deprecated and will be removed only in a future major release, after `northwestern-laravel-ui` is retired. `->footer(enabled:)` is not deprecated.
 
